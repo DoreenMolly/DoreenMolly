@@ -1,15 +1,15 @@
 # Hi, I am Doreen
 
 I'm a Computer Science student at **Bowdoin College** (Class of 2028)
-interested in using data and software to solve real problems.
+interested in using data to solve real problems.
 
 ## What I'm working on
 - **Kenyan coffee yield analysis**: econometric analysis of what's driving
   yield decline, with public-facing visualizations → (https://github.com/DoreenMolly/kenya-coffee-research)
-- Exploring [SQL]
+- **mindful-gate**: distraction blocker extension that shows you something meaningful before distracting site load
 
 ## Tools I use
-**Languages:** Python · R · SQL · Java
+**Languages:** Python · R · SQL · Java · HTML · CSS · JavaScript 
 **Data:** pandas · NumPy · scikit-learn · statsmodels · matplotlib · Tableau
 **Other:** Git · Jupyter 
 
