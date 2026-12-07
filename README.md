@@ -5,13 +5,14 @@ interested in using data to solve real problems.
 
 ## What I'm working on
 
-- **mindful-gate**: distraction blocker extension that shows you something meaningful before distracting site load → (https://github.com/DoreenMolly/mindful-gate)
-- **Kenyan coffee yield analysis**: econometric analysis of what's driving yield decline, with public-facing visualizations → (https://github.com/DoreenMolly/kenya-coffee-research)
-  
+- **Medical Center Management System**: relational database design for a medical center, including an ER model, schema, and SQL, built for my Files and Databases course → [repo](https://github.com/DoreenMolly/Medical_Center_Management_System)
+
 ## Tools I use
-**Languages:** Python · R · SQL · Java · HTML · CSS · JavaScript 
-**Data:** pandas · NumPy · scikit-learn · statsmodels · matplotlib · Tableau
-**Other:** Git · Jupyter 
+
+- **Languages:** SQL 
+- **Data:** Schema · ER-Modeling 
+- **Other:** Git 
 
 ## Reach me
-[LinkedIn](www.linkedin.com/in/doreen-molly-wanjiru) · [Email](dwanjiru@bowdoin.edu.com) 
+
+[LinkedIn](https://www.linkedin.com/in/doreen-molly-wanjiru) · [Email](mailto:dwanjiru@bowdoin.edu)
